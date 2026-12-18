@@ -1,0 +1,23 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2024-04-11 15:51:43 -0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:snowy_plains": "2024-04-11 15:53:11 -0300",
+      "minecraft:desert": "2024-04-11 15:51:44 -0300",
+      "minecraft:plains": "2024-04-11 15:51:49 -0300"
+    },
+    "done": false
+  },
+  "minecraft:recipes/redstone/repeater": {
+    "criteria": {
+      "has_redstone_torch": "2024-04-11 15:54:50 -0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

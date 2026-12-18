@@ -1,0 +1,173 @@
+configuration_version: v5
+worlds:
+  Casas:
+    plot:
+      height: 62
+      size: 42
+      filling: quartz_slab
+      floor: minecraft:grass_block
+      bedrock: false
+      biome: minecraft:forest
+      sign_material: OAK_WALL_SIGN
+      auto_merge: false
+      create_signs: true
+    wall:
+      place_top_block: true
+      block: minecraft:stone_slab
+      block_claimed: quartz_slab
+      filling: quartz_block
+      height: 62
+    road:
+      width: 7
+      height: 62
+      block: gray_concrete
+      flags: {}
+    world:
+      component_below_bedrock: false
+      max_gen_height: 255
+      max_height: 256
+      gamemode: creative
+      min_gen_height: 0
+      min_height: 1
+      border_size: 1
+      border: false
+    misc_spawn_unowned: false
+    home:
+      nonmembers: side
+      default: side
+    schematic:
+      specify_on_claim: false
+      on_claim: false
+      file: 'null'
+      schematics: []
+    chat:
+      forced: false
+      enabled: true
+    economy:
+      prices:
+        merge: 100
+        sell: 100
+        claim: 100
+      use: false
+    event:
+      spawn:
+        egg: true
+        breeding: true
+        custom: true
+    natural_mob_spawning: true
+    mob_spawner_spawning: true
+    flags: {}
+  Casa:
+    plot:
+      height: 62
+      size: 42
+      filling: stone
+      floor: grass_block
+      bedrock: true
+      biome: minecraft:forest
+      sign_material: OAK_WALL_SIGN
+      auto_merge: false
+      create_signs: true
+    wall:
+      place_top_block: true
+      block: stone_slab
+      block_claimed: quartz_slab
+      filling: quartz_block
+      height: 62
+    road:
+      width: 7
+      height: 62
+      block: gray_concrete
+      flags: {}
+    world:
+      component_below_bedrock: false
+      max_gen_height: 255
+      max_height: 256
+      gamemode: creative
+      min_gen_height: 0
+      min_height: 1
+      border_size: 1
+      border: false
+    misc_spawn_unowned: false
+    home:
+      nonmembers: side
+      default: side
+    schematic:
+      specify_on_claim: false
+      on_claim: false
+      file: 'null'
+      schematics: []
+    chat:
+      forced: false
+      enabled: true
+    economy:
+      prices:
+        merge: 100
+        sell: 100
+        claim: 100
+      use: false
+    event:
+      spawn:
+        egg: true
+        breeding: true
+        custom: true
+    natural_mob_spawning: true
+    mob_spawner_spawning: true
+    flags: {}
+  Minigames:
+    plot:
+      height: 64
+      size: 200
+      filling: air
+      floor: grass_block
+      bedrock: true
+      biome: minecraft:forest
+      sign_material: OAK_WALL_SIGN
+      auto_merge: false
+      create_signs: true
+    wall:
+      place_top_block: true
+      block: stone
+      block_claimed: quartz_block
+      filling: quartz_block
+      height: 64
+    road:
+      width: 2
+      height: 64
+      block: quartz_block
+      flags: {}
+    world:
+      component_below_bedrock: false
+      max_gen_height: 255
+      max_height: 256
+      gamemode: creative
+      min_gen_height: 0
+      min_height: 1
+      border_size: 1
+      border: false
+    misc_spawn_unowned: false
+    home:
+      nonmembers: side
+      default: side
+    schematic:
+      specify_on_claim: false
+      on_claim: false
+      file: 'null'
+      schematics: []
+    chat:
+      forced: false
+      enabled: true
+    economy:
+      prices:
+        merge: 100
+        sell: 100
+        claim: 100
+      use: false
+    event:
+      spawn:
+        egg: true
+        breeding: true
+        custom: true
+    natural_mob_spawning: true
+    mob_spawner_spawning: true
+    flags: {}

@@ -1,0 +1,82 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:leaf_litter": 5,
+      "minecraft:carrot": 1,
+      "minecraft:crafting_table": 3,
+      "minecraft:yellow_bed": 3,
+      "minecraft:oak_planks": 7,
+      "minecraft:potato": 5,
+      "minecraft:dirt": 120,
+      "minecraft:oak_log": 3,
+      "minecraft:wheat_seeds": 11
+    },
+    "minecraft:dropped": {
+      "minecraft:dirt": 1
+    },
+    "minecraft:killed": {
+      "minecraft:iron_golem": 1,
+      "minecraft:villager": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 4802,
+      "minecraft:walk_one_cm": 220409,
+      "minecraft:walk_under_water_one_cm": 1001,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 8995,
+      "minecraft:play_time": 41846,
+      "minecraft:damage_dealt": 1894,
+      "minecraft:jump": 369,
+      "minecraft:time_since_death": 4775,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 3584,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 13206,
+      "minecraft:total_world_time": 41846,
+      "minecraft:fly_one_cm": 3042,
+      "minecraft:walk_on_water_one_cm": 7835,
+      "minecraft:climb_one_cm": 2424,
+      "minecraft:deaths": 30,
+      "minecraft:player_kills": 2
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 7,
+      "minecraft:iron_golem": 21
+    },
+    "minecraft:mined": {
+      "minecraft:bush": 1,
+      "minecraft:dirt": 52,
+      "minecraft:grass_block": 33,
+      "minecraft:wheat": 9,
+      "minecraft:oak_planks": 6,
+      "minecraft:carrots": 8,
+      "minecraft:short_grass": 6,
+      "minecraft:yellow_bed": 3,
+      "minecraft:oak_leaves": 5,
+      "minecraft:dirt_path": 16,
+      "minecraft:seagrass": 1,
+      "minecraft:potatoes": 5,
+      "minecraft:crafting_table": 3,
+      "minecraft:leaf_litter": 3,
+      "minecraft:oak_log": 19
+    },
+    "minecraft:crafted": {
+      "minecraft:oak_planks": 44
+    },
+    "minecraft:picked_up": {
+      "minecraft:yellow_bed": 3,
+      "minecraft:carrot": 8,
+      "minecraft:leaf_litter": 5,
+      "minecraft:dirt": 124,
+      "minecraft:oak_log": 21,
+      "minecraft:potato": 3,
+      "minecraft:oak_planks": 7,
+      "minecraft:wheat_seeds": 11,
+      "minecraft:wheat": 1,
+      "minecraft:crafting_table": 3,
+      "minecraft:torch": 1
+    }
+  },
+  "DataVersion": 4790
+}

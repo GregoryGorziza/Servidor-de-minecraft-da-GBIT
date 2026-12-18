@@ -1,0 +1,19 @@
+grupos:
+  teste:
+    nome: TESTE
+    objetivos:
+    - |2
+       - fazer plot do buildbattle
+       - mover os mapas dos parkour e outros para mundo minigames
+  pan:
+    nome: PAN
+    objetivos: []
+  americano:
+    nome: americano
+    objetivos: []
+  rainha:
+    nome: rainha
+    objetivos: []
+  beta:
+    nome: beta
+    objetivos: []

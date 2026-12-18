@@ -1,0 +1,50 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stone_sword": 156,
+      "minecraft:snowball": 285,
+      "minecraft:black_wool": 256,
+      "minecraft:netherite_shovel": 457,
+      "minecraft:white_wool": 35
+    },
+    "minecraft:dropped": {
+      "minecraft:lime_wool": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 11299,
+      "minecraft:walk_one_cm": 350720,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 1801,
+      "minecraft:damage_taken": 1408,
+      "minecraft:damage_dealt": 1779,
+      "minecraft:play_time": 45755,
+      "minecraft:jump": 430,
+      "minecraft:time_since_death": 11221,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 200381,
+      "minecraft:fall_one_cm": 9359,
+      "minecraft:total_world_time": 45755,
+      "minecraft:fly_one_cm": 114183,
+      "minecraft:walk_on_water_one_cm": 6114,
+      "minecraft:crouch_one_cm": 1158,
+      "minecraft:sneak_time": 628,
+      "minecraft:climb_one_cm": 708,
+      "minecraft:deaths": 6,
+      "minecraft:player_kills": 8
+    },
+    "minecraft:mined": {
+      "minecraft:snow_block": 457
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 6
+    },
+    "minecraft:crafted": {
+      "minecraft:snow_block": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:brown_wool": 1,
+      "minecraft:snowball": 1360
+    }
+  },
+  "DataVersion": 4790
+}

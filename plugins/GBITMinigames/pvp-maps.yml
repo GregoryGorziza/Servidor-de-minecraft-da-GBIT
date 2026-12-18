@@ -1,0 +1,57 @@
+mapas:
+  Fabrica:
+    disponivel: false
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    tempo_partida: 300
+    raio_spawn: 50
+    centro:
+      mundo: Minigames
+      x: 93.43904184596579
+      y: 65.0
+      z: 119.45464211680944
+      yaw: 85.04891967773438
+      pitch: 89.09999084472656
+    schematic: Fabrica
+  BETa:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    tempo_partida: 300
+    raio_spawn: 10
+    centro:
+      mundo: Minigames
+      x: -258.6301205858839
+      y: 65.0
+      z: -250.82470717274404
+      yaw: 84.45672607421875
+      pitch: 83.71820831298828
+    schematic: BETa
+  beta:
+    disponivel: false
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    tempo_partida: 300
+    raio_spawn: 10
+    centro:
+      mundo: Minigames
+      x: -262.858778052062
+      y: 65.0
+      z: -247.13751245967723
+      yaw: -21.01220703125
+      pitch: 21.750350952148438
+    schematic: beta
+  Parque_Rainha:
+    disponivel: false
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    tempo_partida: 300
+    raio_spawn: 10
+    centro:
+      mundo: Minigames
+      x: 278.38312428252794
+      y: 66.0
+      z: 328.42709427347063
+      yaw: -178.3480987548828
+      pitch: 87.90016174316406
+    schematic: Parque_Rainha

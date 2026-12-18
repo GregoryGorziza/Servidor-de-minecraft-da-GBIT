@@ -1,0 +1,234 @@
+mapas:
+  Beta:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 45
+    tempo_partida: 420
+    pos1:
+      mundo: Minigames
+      x: -259.32867854931396
+      y: 65.0
+      z: -250.95715219806797
+      yaw: -19.263763
+      pitch: 20.317423
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: -259.32867854931396
+      y: 65.0
+      z: -250.95715219806797
+      yaw: -19.263763
+      pitch: 20.317423
+    spawn_procuradores:
+      mundo: Minigames
+      x: -259.32867854931396
+      y: 65.0
+      z: -250.95715219806797
+      yaw: -19.263763
+      pitch: 20.317423
+    schematic: Beta
+  Parque_rainha:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 60
+    tempo_partida: 300
+    pos1:
+      mundo: Minigames
+      x: 273.5238574758411
+      y: 65.0
+      z: 261.3656758096701
+      yaw: 1.9508972
+      pitch: 77.25
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: 273.5238574758411
+      y: 65.0
+      z: 261.3656758096701
+      yaw: 1.9508972
+      pitch: 77.25
+    spawn_procuradores:
+      mundo: Minigames
+      x: 273.5238574758411
+      y: 65.0
+      z: 261.3656758096701
+      yaw: 1.9508972
+      pitch: 77.25
+  Mansao_Pan:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 60
+    tempo_partida: 300
+    pos1:
+      mundo: Minigames
+      x: 495.2366459795909
+      y: 65.0
+      z: 304.43274495844724
+      yaw: -93.74985
+      pitch: 9.750003
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: 495.2366459795909
+      y: 65.0
+      z: 304.43274495844724
+      yaw: -93.74985
+      pitch: 9.750003
+    spawn_procuradores:
+      mundo: Minigames
+      x: 495.2366459795909
+      y: 65.0
+      z: 304.43274495844724
+      yaw: -93.74985
+      pitch: 9.750003
+  Colegio_Beta:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 45
+    tempo_partida: 420
+    pos1:
+      mundo: Minigames
+      x: -257.3594524728617
+      y: 65.0
+      z: -250.9194904951016
+      yaw: 122.76917
+      pitch: 71.29739
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: -257.3594524728617
+      y: 65.0
+      z: -250.9194904951016
+      yaw: 122.76917
+      pitch: 71.29739
+    spawn_procuradores:
+      mundo: Minigames
+      x: -257.3594524728617
+      y: 65.0
+      z: -250.9194904951016
+      yaw: 122.76917
+      pitch: 71.29739
+  parque_rainha:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 45
+    tempo_partida: 420
+    pos1:
+      mundo: Minigames
+      x: 273.69073361814765
+      y: 65.0
+      z: 263.6771029866836
+      yaw: 16.649824
+      pitch: 51.74997
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: 273.69073361814765
+      y: 65.0
+      z: 263.6771029866836
+      yaw: 16.649824
+      pitch: 51.74997
+    spawn_procuradores:
+      mundo: Minigames
+      x: 273.69073361814765
+      y: 65.0
+      z: 263.6771029866836
+      yaw: 16.649824
+      pitch: 51.74997
+  mansao_pan:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 45
+    tempo_partida: 420
+    pos1:
+      mundo: Minigames
+      x: 499.9138124261668
+      y: 65.0
+      z: 303.8444555285342
+      yaw: 89.541504
+      pitch: 15.599789
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: 499.9138124261668
+      y: 65.0
+      z: 303.8444555285342
+      yaw: 89.541504
+      pitch: 15.599789
+    spawn_procuradores:
+      mundo: Minigames
+      x: 499.9138124261668
+      y: 65.0
+      z: 303.8444555285342
+      yaw: 89.541504
+      pitch: 15.599789
+  Selva_Rainha:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 45
+    tempo_partida: 420
+    pos1:
+      mundo: Gbit_Old
+      x: 671.2168074037495
+      y: -39.0
+      z: 1015.3085900979119
+      yaw: -58.799805
+      pitch: 2.2499962
+    pos2: {}
+    spawn_escondedores:
+      mundo: Gbit_Old
+      x: 671.2168074037495
+      y: -39.0
+      z: 1015.3085900979119
+      yaw: -58.799805
+      pitch: 2.2499962
+    spawn_procuradores:
+      mundo: Gbit_Old
+      x: 671.2168074037495
+      y: -39.0
+      z: 1015.3085900979119
+      yaw: -58.799805
+      pitch: 2.2499962
+  Selva:
+    disponivel: true
+    jogadores_minimo: 2
+    jogadores_maximo: 16
+    proporcao_procuradores: 0.25
+    tempo_esconder: 60
+    tempo_partida: 300
+    pos1:
+      mundo: Minigames
+      x: -103.95842060455415
+      y: 65.0
+      z: -493.34036448977247
+      yaw: -96.910934
+      pitch: 12.900075
+    pos2: {}
+    spawn_escondedores:
+      mundo: Minigames
+      x: -103.95842060455415
+      y: 65.0
+      z: -493.34036448977247
+      yaw: -96.910934
+      pitch: 12.900075
+    spawn_procuradores:
+      mundo: Minigames
+      x: -103.95842060455415
+      y: 65.0
+      z: -493.34036448977247
+      yaw: -96.910934
+      pitch: 12.900075

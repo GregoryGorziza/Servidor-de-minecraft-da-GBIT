@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:yellow_concrete": 78,
+      "minecraft:light_gray_concrete": 5,
+      "minecraft:white_concrete": 6,
+      "minecraft:gray_concrete": 14,
+      "minecraft:quartz_block": 12,
+      "minecraft:bedrock": 9
+    },
+    "minecraft:dropped": {
+      "minecraft:nether_star": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 130634,
+      "minecraft:walk_one_cm": 90330,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 60,
+      "minecraft:play_time": 130634,
+      "minecraft:damage_dealt": 67,
+      "minecraft:jump": 150,
+      "minecraft:time_since_death": 130634,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 47195,
+      "minecraft:fall_one_cm": 3649,
+      "minecraft:total_world_time": 130634,
+      "minecraft:fly_one_cm": 399433,
+      "minecraft:sneak_time": 14,
+      "minecraft:climb_one_cm": 300
+    },
+    "minecraft:picked_up": {
+      "minecraft:nether_star": 1
+    }
+  },
+  "DataVersion": 4790
+}

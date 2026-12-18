@@ -1,0 +1,51 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stripped_spruce_log": 37,
+      "minecraft:sculk_shrieker": 2,
+      "minecraft:oak_shelf": 5,
+      "minecraft:bricks": 142,
+      "minecraft:splash_potion": 3,
+      "minecraft:netherite_sword": 3,
+      "minecraft:spruce_shelf": 25,
+      "minecraft:respawn_anchor": 1,
+      "minecraft:oak_planks": 21,
+      "minecraft:potion": 1,
+      "minecraft:gray_concrete": 1,
+      "minecraft:stripped_spruce_wood": 4
+    },
+    "minecraft:dropped": {
+      "minecraft:stripped_spruce_log": 1,
+      "minecraft:bricks": 1,
+      "minecraft:light_blue_terracotta": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 45095,
+      "minecraft:walk_one_cm": 65792,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 727,
+      "minecraft:damage_dealt": 225,
+      "minecraft:play_time": 65351,
+      "minecraft:jump": 157,
+      "minecraft:time_since_death": 45038,
+      "minecraft:drop": 3,
+      "minecraft:sprint_one_cm": 55341,
+      "minecraft:fall_one_cm": 5245,
+      "minecraft:total_world_time": 65351,
+      "minecraft:fly_one_cm": 217080,
+      "minecraft:crouch_one_cm": 76,
+      "minecraft:sneak_time": 212,
+      "minecraft:deaths": 3,
+      "minecraft:player_kills": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_shelf": 1,
+      "minecraft:bricks": 1,
+      "minecraft:light_blue_terracotta": 3
+    }
+  },
+  "DataVersion": 4790
+}

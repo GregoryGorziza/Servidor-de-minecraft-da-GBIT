@@ -1,0 +1,119 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:dirt": 59,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:cobblestone": 117,
+      "minecraft:wooden_sword": 2,
+      "minecraft:white_wool": 4,
+      "minecraft:crafting_table": 3,
+      "minecraft:snowball": 1004,
+      "minecraft:raw_copper": 12,
+      "minecraft:rotten_flesh": 2,
+      "minecraft:coal": 2,
+      "minecraft:oak_log": 9,
+      "minecraft:firefly_bush": 1,
+      "minecraft:stone_sword": 1,
+      "minecraft:wheat_seeds": 5,
+      "minecraft:mutton": 8
+    },
+    "minecraft:custom": {
+      "minecraft:pig_one_cm": 25299,
+      "minecraft:time_since_rest": 64661,
+      "minecraft:leave_game": 2,
+      "minecraft:mob_kills": 5,
+      "minecraft:damage_taken": 3630,
+      "minecraft:time_since_death": 64600,
+      "minecraft:strider_one_cm": 20130,
+      "minecraft:sleep_in_bed": 3,
+      "minecraft:total_world_time": 137025,
+      "minecraft:crouch_one_cm": 1495,
+      "minecraft:climb_one_cm": 9904,
+      "minecraft:deaths": 10,
+      "minecraft:player_kills": 2,
+      "minecraft:interact_with_crafting_table": 10,
+      "minecraft:walk_one_cm": 632625,
+      "minecraft:horse_one_cm": 34172,
+      "minecraft:walk_under_water_one_cm": 1813,
+      "minecraft:play_time": 137025,
+      "minecraft:damage_dealt": 1173,
+      "minecraft:jump": 1534,
+      "minecraft:drop": 3,
+      "minecraft:sprint_one_cm": 79079,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 38107,
+      "minecraft:fly_one_cm": 161270,
+      "minecraft:walk_on_water_one_cm": 18645,
+      "minecraft:sneak_time": 923
+    },
+    "minecraft:used": {
+      "minecraft:stone_sword": 18,
+      "minecraft:spruce_leaves": 24,
+      "minecraft:oak_leaves": 29,
+      "minecraft:horn_coral_block": 6,
+      "minecraft:wooden_pickaxe": 12,
+      "minecraft:bubble_coral_block": 2,
+      "minecraft:netherite_shovel": 463,
+      "minecraft:white_wool": 1,
+      "minecraft:copper_chain": 11,
+      "minecraft:sea_lantern": 72,
+      "minecraft:spruce_log": 9,
+      "minecraft:oak_sign": 2,
+      "minecraft:shroomlight": 9,
+      "minecraft:crafting_table": 4,
+      "minecraft:wooden_sword": 23,
+      "minecraft:fire_coral_block": 2,
+      "minecraft:snowball": 26,
+      "minecraft:cat_spawn_egg": 20,
+      "minecraft:amethyst_cluster": 1,
+      "minecraft:carrot_on_a_stick": 30,
+      "minecraft:stone_pickaxe": 150,
+      "minecraft:warped_fungus_on_a_stick": 38
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 4,
+      "minecraft:spider": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:crafting_table": 1,
+      "minecraft:wooden_sword": 1,
+      "minecraft:wooden_pickaxe": 1
+    },
+    "minecraft:broken": {
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 28,
+      "minecraft:firefly_bush": 1,
+      "minecraft:snow_block": 463,
+      "minecraft:oak_leaves": 8,
+      "minecraft:bush": 1,
+      "minecraft:dirt": 36,
+      "minecraft:crafting_table": 3,
+      "minecraft:oak_log": 9,
+      "minecraft:coal_ore": 2,
+      "minecraft:grass_block": 25,
+      "minecraft:copper_ore": 3,
+      "minecraft:stone": 114
+    },
+    "minecraft:crafted": {
+      "minecraft:stone_sword": 1,
+      "minecraft:stick": 12,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:snow_block": 46,
+      "minecraft:oak_planks": 36,
+      "minecraft:wooden_sword": 1,
+      "minecraft:stone_pickaxe": 2,
+      "minecraft:oak_sign": 3,
+      "minecraft:crafting_table": 2
+    },
+    "minecraft:killed_by": {
+      "minecraft:skeleton": 1,
+      "minecraft:player": 1,
+      "minecraft:creeper": 1,
+      "minecraft:spider": 2,
+      "minecraft:zombie": 3
+    }
+  },
+  "DataVersion": 4790
+}

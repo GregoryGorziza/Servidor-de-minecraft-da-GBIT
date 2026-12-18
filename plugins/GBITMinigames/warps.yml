@@ -1,0 +1,368 @@
+warps:
+  casa_pedro_pf:
+    world: Casa
+    x: -103.45922412104831
+    y: 63.0
+    z: -26.303629880076024
+    yaw: 87.33205
+    pitch: 30.487957
+    private: false
+  casa_maria:
+    world: Casa
+    x: -25.754827375111862
+    y: 63.0
+    z: 54.20283923365617
+    yaw: -2.6986084
+    pitch: 42.24896
+    private: false
+  casa_maria_alice:
+    world: Casa
+    x: -25.754827375111862
+    y: 63.0
+    z: 54.20283923365617
+    yaw: -2.6986084
+    pitch: 42.24896
+    private: false
+  casa_pedro:
+    world: Casa
+    x: 56.381235947838796
+    y: 63.0
+    z: -73.47443084694416
+    yaw: -90.43872
+    pitch: 90.0
+    private: false
+  casa_otto_w:
+    world: Casa
+    x: 53.548024648459574
+    y: 63.0
+    z: -24.543982554131887
+    yaw: -90.06586
+    pitch: 86.363144
+    private: false
+  casa_lucas_sky:
+    world: Casa
+    x: -154.9757376852472
+    y: 63.0
+    z: 59.809743989435376
+    yaw: -69.86825
+    pitch: 39.33795
+    private: false
+  casa_rodrigo_rf:
+    world: Casa
+    x: -5.267647904465729
+    y: 63.0
+    z: -103.19923326503265
+    yaw: 157.94794
+    pitch: 38.399982
+    private: false
+  casa_vicente_sc:
+    world: Casa
+    x: 8.208330369947577
+    y: 63.0
+    z: -107.54565293250785
+    yaw: 176.84796
+    pitch: 47.400013
+    private: false
+  isabela_c:
+    world: Casa
+    x: -129.36862681508356
+    y: 63.0
+    z: -191.28552490544192
+    yaw: 171.64967
+    pitch: 63.347572
+    private: false
+  enzo_gabriel:
+    world: Casa
+    x: -88.99534759461324
+    y: 63.0
+    z: -177.3661220183832
+    yaw: -101.98804
+    pitch: 32.850006
+    private: false
+  survivel:
+    world: Survivel
+    x: 16.5
+    y: 68.0
+    z: -47.5
+    yaw: -1.8000001
+    pitch: 42.45
+    private: true
+  zombies:
+    world: Minigames
+    x: 197.73513607088552
+    y: 65.0
+    z: 409.02809111295966
+    yaw: -131.10011
+    pitch: 79.19993
+    private: true
+  t:
+    world: Casa
+    x: -11.113748590214545
+    y: 63.0
+    z: -157.40430990470355
+    yaw: -122.38748
+    pitch: 14.999979
+    private: false
+  tt:
+    world: Casa
+    x: 14.095262567636652
+    y: 63.0
+    z: -175.3517522802594
+    yaw: -110.25032
+    pitch: 39.150032
+    private: false
+  rei_rainha_2n:
+    world: Minigames
+    x: 357.22078028306385
+    y: 65.0
+    z: 62.64098249552554
+    yaw: -0.7524498
+    pitch: 90.0
+    private: true
+  aurora:
+    world: Casa
+    x: 25.552570647261884
+    y: 64.0
+    z: 66.69999998807907
+    yaw: -1.6393784
+    pitch: 39.749985
+    private: false
+  benjamim:
+    world: Casa
+    x: 68.93093443175712
+    y: 58.0
+    z: 75.62541314734301
+    yaw: 89.412445
+    pitch: 27.750051
+    private: false
+  bento_lopes:
+    world: Casa
+    x: -81.99105718653685
+    y: 63.0
+    z: 55.88192804462943
+    yaw: 0.043682426
+    pitch: 6.3922186
+    private: false
+  gabi:
+    world: Casa
+    x: -123.94656380521512
+    y: 63.0
+    z: -103.90983744984274
+    yaw: 175.81158
+    pitch: 31.800009
+    private: false
+  inacio_ks:
+    world: Casa
+    x: -115.4129420048279
+    y: 63.0
+    z: 54.69573244302009
+    yaw: 0.1820375
+    pitch: 23.887861
+    private: false
+  joao_manuel:
+    world: Casa
+    x: -73.26412665083323
+    y: 64.0625
+    z: -118.41183718027939
+    yaw: -20.986694
+    pitch: 38.099964
+    private: false
+    icon: GRASS_BLOCK
+  laura:
+    world: Casa
+    x: -108.21823581528126
+    y: 62.9375
+    z: -75.94834184019174
+    yaw: 88.96142
+    pitch: 7.499945
+    private: false
+    icon: GRASS_BLOCK
+  teste:
+    world: Casa
+    x: -13.388845966516888
+    y: 63.0
+    z: -157.56645409918443
+    yaw: 93.311615
+    pitch: 14.399992
+    private: false
+  test:
+    world: Casa
+    x: -17.81341502842385
+    y: 63.0
+    z: -164.65693965871904
+    yaw: 85.66192
+    pitch: 14.550016
+    private: false
+  maria:
+    world: Casa
+    x: -36.293141556972415
+    y: 68.16991331993012
+    z: 80.38459940658521
+    yaw: -84.92376
+    pitch: 24.969933
+    private: false
+  pedro:
+    world: Casa
+    x: -102.10434795289372
+    y: 63.0
+    z: -39.62077555362788
+    yaw: -114.88852
+    pitch: 50.699837
+    private: false
+  bento:
+    world: Casa
+    x: -84.87379501776735
+    y: 68.0
+    z: 82.64804214736229
+    yaw: 35.71057
+    pitch: 51.0001
+    private: false
+  otto:
+    world: Casa
+    x: 79.9905723806657
+    y: 63.0625
+    z: -25.37438083692229
+    yaw: 82.66076
+    pitch: 86.549995
+    private: false
+  joaquim:
+    world: Casa
+    x: 80.75348989901892
+    y: 80.0
+    z: 22.142838394246883
+    yaw: 98.49341
+    pitch: -5.7848525
+    private: false
+  benjamin:
+    world: Casa
+    x: -135.3159816791096
+    y: 63.0
+    z: 36.99666377384425
+    yaw: 125.43982
+    pitch: 38.749283
+    private: false
+    icon: GRASS_BLOCK
+  aux:
+    world: Gbit_Old
+    x: -676.3229720950021
+    y: 249.0
+    z: 741.6705215726455
+    yaw: 72.60005
+    pitch: 10.500003
+    private: true
+    icon: GRASS_BLOCK
+    category: privado
+  z_beta_5m_pz:
+    world: Minigames
+    x: 94.20773607142128
+    y: 65.0
+    z: -69.54856623296607
+    yaw: -2.639477
+    pitch: 28.499992
+    private: true
+    icon: QUARTZ_BLOCK
+  beta_5m_zumbis:
+    world: Gbit_Old
+    x: -825.2218960530014
+    y: -60.0
+    z: 1738.4448149535394
+    yaw: -98.249954
+    pitch: 26.99998
+    private: true
+    icon: ZOMBIE_HEAD
+  0_casas:
+    world: Casa
+    x: -21.63548890407172
+    y: 63.0
+    z: -23.421719978789863
+    yaw: 83.2616
+    pitch: 27.149996
+    private: true
+    icon: DARK_OAK_DOOR
+  beta_colegio:
+    world: Minigames
+    x: -257.3594524728617
+    y: 65.0
+    z: -250.9194904951016
+    yaw: -5.3308315
+    pitch: 30.197403
+    private: true
+    icon: LECTERN
+  beta_6n:
+    world: Minigames
+    x: 106.38147209132555
+    y: 65.0
+    z: -291.50299314857756
+    yaw: -0.45666504
+    pitch: 90.0
+    private: true
+    icon: QUARTZ_BLOCK
+  americano_5n:
+    world: Minigames
+    x: -291.1356943415415
+    y: 65.0
+    z: -524.2189135146506
+    yaw: -177.46057
+    pitch: 24.60012
+    private: true
+    icon: QUARTZ_BLOCK
+  lobby:
+    world: Minigames
+    x: 93.54766597776661
+    y: 66.0
+    z: 94.35215282863624
+    yaw: -177.29893
+    pitch: 49.05007
+    private: true
+    category: privado
+    icon: QUARTZ_BLOCK
+  skywars:
+    world: Minigames
+    x: 159.55024707492362
+    y: 159.0
+    z: -439.4148507714653
+    yaw: 116.989624
+    pitch: 12.300004
+    private: true
+    category: privado
+    icon: OBSIDIAN
+  starwars_minigame:
+    world: Minigames
+    x: -32.011407406818556
+    y: 65.0
+    z: 283.3996137262304
+    yaw: 131.54974
+    pitch: 50.699963
+    private: true
+    category: privado
+    icon: GRASS_BLOCK
+  skywars_pedro_5:
+    world: Minigames
+    x: 96.53026356367846
+    y: 237.0
+    z: 508.30000001192093
+    yaw: 142.04797
+    pitch: 82.95001
+    private: true
+    category: privado
+    icon: GRASS_BLOCK
+  buildbattle:
+    world: Casa
+    x: -269.0571190237474
+    y: 63.0
+    z: 613.8233979786163
+    yaw: -160.93837
+    pitch: 36.5999
+    private: true
+    category: privado
+    icon: COPPER_PICKAXE
+  gbit_old:
+    world: Gbit_Old
+    x: -256.5674628734577
+    y: -60.0
+    z: 251.3982968909362
+    yaw: 3.449994
+    pitch: 90.0
+    private: true
+    category: privado
+    icon: NETHER_STAR

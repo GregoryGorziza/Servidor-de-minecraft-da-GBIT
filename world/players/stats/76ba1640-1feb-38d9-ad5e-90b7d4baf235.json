@@ -1,0 +1,117 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:yellow_concrete": 33,
+      "minecraft:sand": 1,
+      "minecraft:stone_sword": 47,
+      "minecraft:wooden_pickaxe": 95,
+      "minecraft:black_wool": 25,
+      "minecraft:andesite": 3,
+      "minecraft:netherite_shovel": 297,
+      "minecraft:potato": 2,
+      "minecraft:cobblestone": 18,
+      "minecraft:crafting_table": 2,
+      "minecraft:snowball": 46,
+      "minecraft:oak_planks": 1,
+      "minecraft:light_gray_wool": 6,
+      "minecraft:dirt": 17
+    },
+    "minecraft:killed": {
+      "minecraft:skeleton": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:potato": 3,
+      "minecraft:cobblestone": 1,
+      "minecraft:wooden_pickaxe": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 8,
+      "minecraft:talked_to_villager": 1,
+      "minecraft:time_since_rest": 133,
+      "minecraft:walk_one_cm": 256321,
+      "minecraft:walk_under_water_one_cm": 2260,
+      "minecraft:damage_taken": 4723,
+      "minecraft:mob_kills": 1,
+      "minecraft:play_time": 113904,
+      "minecraft:damage_dealt": 1753,
+      "minecraft:jump": 641,
+      "minecraft:time_since_death": 73,
+      "minecraft:drop": 5,
+      "minecraft:sprint_one_cm": 568861,
+      "minecraft:fall_one_cm": 14702,
+      "minecraft:total_world_time": 113904,
+      "minecraft:swim_one_cm": 8041,
+      "minecraft:fly_one_cm": 193597,
+      "minecraft:walk_on_water_one_cm": 7624,
+      "minecraft:crouch_one_cm": 72,
+      "minecraft:sneak_time": 710,
+      "minecraft:climb_one_cm": 1151,
+      "minecraft:deaths": 16,
+      "minecraft:player_kills": 8
+    },
+    "minecraft:broken": {
+      "minecraft:wooden_pickaxe": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 6,
+      "minecraft:creeper": 2,
+      "minecraft:iron_golem": 6
+    },
+    "minecraft:mined": {
+      "minecraft:tall_grass": 8,
+      "minecraft:snow_block": 297,
+      "minecraft:glass_pane": 1,
+      "minecraft:dirt": 49,
+      "minecraft:vine": 1,
+      "minecraft:andesite": 4,
+      "minecraft:grass_block": 35,
+      "minecraft:wheat": 4,
+      "minecraft:oak_planks": 15,
+      "minecraft:cobblestone": 12,
+      "minecraft:short_grass": 41,
+      "minecraft:wall_torch": 1,
+      "minecraft:sand": 4,
+      "minecraft:dirt_path": 3,
+      "minecraft:crafting_table": 1,
+      "minecraft:oak_log": 6,
+      "minecraft:birch_planks": 3,
+      "minecraft:jungle_log": 7,
+      "minecraft:farmland": 3,
+      "minecraft:stone": 33,
+      "minecraft:oak_door": 2
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 10,
+      "minecraft:jungle_planks": 14,
+      "minecraft:snow_block": 1,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 2,
+      "minecraft:wooden_sword": 1,
+      "minecraft:jungle_wood": 3,
+      "minecraft:crafting_table": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:diamond_axe": 1,
+      "minecraft:dirt": 96,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:cobblestone": 45,
+      "minecraft:oak_planks": 14,
+      "minecraft:crafting_table": 1,
+      "minecraft:snowball": 1120,
+      "minecraft:arrow": 2,
+      "minecraft:bone": 2,
+      "minecraft:diamond_pickaxe": 1,
+      "minecraft:iron_ingot": 8,
+      "minecraft:andesite": 3,
+      "minecraft:oak_log": 6,
+      "minecraft:potato": 5,
+      "minecraft:sculk_catalyst": 1,
+      "minecraft:sand": 3,
+      "minecraft:birch_planks": 3,
+      "minecraft:wheat_seeds": 12,
+      "minecraft:oak_door": 2,
+      "minecraft:jungle_log": 6
+    }
+  },
+  "DataVersion": 4790
+}

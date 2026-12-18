@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 53372,
+      "minecraft:walk_one_cm": 7623,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 20,
+      "minecraft:play_time": 53372,
+      "minecraft:open_shulker_box": 3,
+      "minecraft:jump": 18,
+      "minecraft:time_since_death": 53372,
+      "minecraft:drop": 11,
+      "minecraft:sprint_one_cm": 670,
+      "minecraft:open_chest": 4,
+      "minecraft:fall_one_cm": 587,
+      "minecraft:total_world_time": 53372,
+      "minecraft:fly_one_cm": 52110,
+      "minecraft:crouch_one_cm": 801,
+      "minecraft:sneak_time": 242,
+      "minecraft:player_kills": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:repeating_command_block": 5,
+      "minecraft:shield": 1,
+      "minecraft:green_shulker_box": 2,
+      "minecraft:potion": 2,
+      "minecraft:netherite_chestplate": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_pressure_plate": 1,
+      "minecraft:green_shulker_box": 2
+    },
+    "minecraft:used": {
+      "minecraft:trident": 2,
+      "minecraft:potion": 1,
+      "minecraft:tuff_bricks": 10,
+      "minecraft:green_shulker_box": 2,
+      "minecraft:milk_bucket": 1
+    }
+  },
+  "DataVersion": 4671
+}

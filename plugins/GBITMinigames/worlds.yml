@@ -1,0 +1,34 @@
+grupo1:
+  enabled: true
+  void_protection: true
+  spawn:
+    ==: org.bukkit.Location
+    world: LavaPan
+    x: 0.0669040838440721
+    y: 0.0
+    z: 0.1864881993496046
+    pitch: 29.849972
+    yaw: 46.293274
+  border_limit: true
+pan:
+  enabled: true
+  void_protection: true
+  spawn:
+    ==: org.bukkit.Location
+    world: LavaPan
+    x: 0.3447584367134701
+    y: 0.0
+    z: 1.067597162202443
+    pitch: 23.249979
+    yaw: 56.34944
+americano:
+  enabled: true
+  void_protection: true
+  spawn:
+    ==: org.bukkit.Location
+    world: Minigames
+    x: -281.44842366381727
+    y: 81.0
+    z: -562.1432565154475
+    pitch: 20.249891
+    yaw: -69.32776

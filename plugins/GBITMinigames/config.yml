@@ -1,0 +1,910 @@
+# =====================================================================
+#              GBITMinigames — config.yml
+#  Configuração central de todos os minigames e do servidor.
+#  Reinicie o servidor após alterações ou use /mg reload.
+# =====================================================================
+
+# ─────────────────────────────────────────────────────────────────────
+#  MÓDULOS — Set false para desativar completamente um minigame.
+#  Quando false: listeners e comandos NÃO são registrados.
+# ─────────────────────────────────────────────────────────────────────
+modules:
+  snow: true
+  tnt: true
+  esconde: true
+  construcao: true
+
+# Futuros minigames — ative aqui ao implementar:
+# skywars:      false
+# swteams:      false
+# among:        false
+# guerra:       false
+# diamond-wars: false
+# prison:       false
+
+# ─────────────────────────────────────────────────────────────────────
+#  LOBBY PRINCIPAL (Hub de Minigames)
+#  Use /mg setmainlobby para definir pela sua posição atual.
+# ─────────────────────────────────────────────────────────────────────
+main-lobby:
+  world: Minigames
+  x: 93.65777788256644
+  y: 66.0
+  z: 94.33131204795275
+  yaw: 0.0012207031
+  pitch: 90.0
+
+# ─────────────────────────────────────────────────────────────────────
+#  CONFIGURAÇÕES GLOBAIS DO SERVIDOR
+#  Controladas por /mg config <opção> <valor>
+#  Persistem entre reinicializações.
+# ─────────────────────────────────────────────────────────────────────
+server-settings:
+  # Explosões de TNT, Creepers, etc.
+  # /mg config tnt <on/off>
+  tnt-enabled: true
+  
+  # Spawn natural de mobs (hostis e passivos)
+  # /mg config mobs <on/off>
+  mob-spawning: false
+  
+  # Ciclo do tempo: day | night | cycle
+  # /mg config time <day/night/cycle>
+  time-lock: cycle
+  
+  # Permite jogadores equiparem armadura no modo Criativo
+  # /mg config creative-armor <on/off>
+  creative-armor: true
+  
+  # Menu de Minigames disponível para jogadores comuns
+  # /mg config menu-jogadores <on/off>
+  menu-jogadores-ativado: false
+  
+  # Jogadores podem iniciar partidas sozinhos (sem ADM)
+  # /mg config inicio-jogadores <on/off>
+  inicio-jogadores-ativado: false
+  
+  # Mínimo de jogadores para iniciar quando liberado
+  # /mg config min-jogadores <numero>
+  min-jogadores-inicio: 4
+  protected-worlds: []
+  pvp-enabled: false
+  warps-menu-jogadores: false
+  chat-mutado: true
+  minigames-menu-ativado: false
+  survival-sem-grupo-ativado: true
+  permissoes-sem-grupo:
+    pacote:
+      skinsrestorer: false
+      projeteis: true
+
+# ─────────────────────────────────────────────────────────────────────
+#  TNT CONTROL (legado — mantido para compatibilidade)
+# ─────────────────────────────────────────────────────────────────────
+tnt:
+  explosions-enabled: true
+
+# ─────────────────────────────────────────────────────────────────────
+#  PLATAFORMA DE NEVE (SNOW)
+# ─────────────────────────────────────────────────────────────────────
+snow:
+  # Área de geração das plataformas (limites X e Z)
+  min-x: -1632
+  max-x: -1585
+  min-z: 2467
+  max-z: 2513
+  
+  # Lobby de espera da Plataforma de Neve
+  # /mg snow → teleporta aqui em Modo Aventura
+  # /mg snow criar → teleporta todos aqui para edição
+  lobby:
+    world: Gbit_Old
+    x: -1608.5
+    y: -19.0
+    z: 2424.5
+
+# ─────────────────────────────────────────────────────────────────────
+#  FUTUROS MINIGAMES
+#  Descomente e configure ao implementar cada um.
+# ─────────────────────────────────────────────────────────────────────
+
+# skywars:
+#   min-players: 2
+#   glass-countdown: 10
+#   spawn-y: 249
+#   lobby:
+#     world: "world"
+#     x: 0.0
+#     y: 64.0
+#     z: 0.0
+
+# swteams:
+#   min-players: 2
+#   teams: [ RED, BLUE, GREEN ]
+#   lobby:
+#     world: "world"
+#     x: -257.0
+#     y: -59.0
+#     z: 251.0
+
+# among:
+#   min-players: 2
+#   voting-duration: 40
+#   kill-cooldown: 10
+#   lobby:
+#     world: "world"
+#     x: 5.0
+#     y: -60.0
+#     z: 286.0
+
+# guerra:
+#   min-players: 2
+#   pvp-default: false
+#   lobby:
+#     world: "world"
+#     x: 0.0
+#     y: 64.0
+#     z: 0.0
+
+# diamond-wars:
+#   min-players: 2
+#   lobby:
+#     world: "world"
+#     x: 0.0
+#     y: 64.0
+#     z: 0.0
+
+# prison:
+#   min-players: 1
+#   auto-start-countdown: 120
+#   lobby:
+#     world: "world"
+#     x: 0.0
+#     y: 64.0
+#     z: 0.0
+
+# ─────────────────────────────────────────────────────────────────────
+#  CONSTRUÇÃO (BUILD BATTLE - 20 LOTES)
+# ─────────────────────────────────────────────────────────────────────
+construcao:
+  config:
+    num_lotes: 20
+    tamanho_lote: 15
+    altura_maxima: 20
+    tempo_construcao: 600
+    tempo_visualizacao: 600
+  lotes:
+    atribuicao: aleatoria
+    permitir_troca: false
+  mapas:
+    rua_cidade:
+      world: Gbit_Old
+      tipo: RUA
+      ativado: true
+      num_lotes: 20
+      fileiras: 2
+    galeria_arte:
+      world: Gbit_Old
+      tipo: FECHADO
+      ativado: true
+      num_lotes: 20
+      fileiras: 3
+
+# ─────────────────────────────────────────────────────────────────────
+#  LOCALIZADOR DE ÁREAS LIVRES
+#  Usado por /mg admin encontrarlocal <tamanho>
+# ─────────────────────────────────────────────────────────────────────
+local-finder:
+  distancia-minima-outros: 200
+  biomas-permitidos:
+  - PLAINS
+  - FOREST
+  - DESERT
+  - SAVANNA
+  - BIRCH_FOREST
+  - TAIGA
+  - SUNFLOWER_PLAINS
+  - FLOWER_FOREST
+# ─────────────────────────────────────────────────────────────────────
+#  GERENCIAMENTO DE TIMES (ADM & RESET NO STARTUP)
+# ─────────────────────────────────────────────────────────────────────
+teams:
+  proximos-raio-padrao: 15.0
+  reset-on-startup: true
+  send-to-lobby-on-startup: true
+plot:
+  passwords:
+    7e170dcc-f1bd-344b-8431-b0d4c95c0056: '1234'
+    8c0784ac-f0c6-3575-b709-c08c8c69a605: 25 11 2015
+    863fc5c8-23a9-34fe-ac29-a57c1b4aef1b: '15092017'
+    20d84ccc-24bf-32b4-9d1b-1bf8bfbb4818: '2592015'
+    3e498eed-2b96-3932-9c8e-b1d0bf727763: '17072017'
+    996d02e9-82b6-3d15-97af-a925617cc681: '03122015'
+    8f7403fd-9546-3aea-abf7-4f6483ebf51a: '2572015'
+    cc1fa888-e259-3efa-a711-191bfbcdd74f: 27 2 2016
+    9087ba74-41db-37f2-9e96-d422692cc52a: '1282018'
+    4731a5b8-abf8-393c-8b7b-82f0cfc9d454: '692018'
+    bf905415-3855-33be-a815-7eaff30c71d1: '21052018'
+    37cdb74b-1287-323d-84f6-d421cd2ac012: '692018'
+    3831f5ee-8401-37bd-83b7-758153fdccac: '29032009'
+  temporary-access: {}
+diamondwars:
+  mapas:
+    padrao:
+      schematic: diamondwars.schem
+      build_seconds: 30
+      center:
+        world: Gbit_Old
+        x: 1463.0
+        y: 10.0
+        z: 1006.0
+        yaw: 0.0
+        pitch: 0.0
+      spawns:
+        '1':
+          world: Gbit_Old
+          x: 1382.0
+          y: 7.0
+          z: 963.0
+          yaw: 0.0
+          pitch: 0.0
+        '2':
+          world: Gbit_Old
+          x: 1534.0
+          y: 7.0
+          z: 956.0
+          yaw: 0.0
+          pitch: 0.0
+        '3':
+          world: Gbit_Old
+          x: 1539.0
+          y: 7.0
+          z: 1043.0
+          yaw: 0.0
+          pitch: 0.0
+        '4':
+          world: Gbit_Old
+          x: 1397.0
+          y: 7.0
+          z: 1089.0
+          yaw: 0.0
+          pitch: 0.0
+      barriers:
+        open1: fill 1463 41 1147 1463 7 865 air
+        open2: fill 1328 7 1006 1598 41 1006 air
+        close1: fill 1463 41 1147 1463 7 865 barrier
+        close2: fill 1328 7 1006 1598 41 1006 barrier
+      quantidade_times: 4
+      pvp_seconds: 120
+      paredes:
+        world: Gbit_Old
+        x: 1463
+        z: 1006
+        minX: 1313
+        maxX: 1613
+        minZ: 856
+        maxZ: 1156
+        minY: -64
+        maxY: 319
+        material: BARRIER
+    Diamonts_wars:
+      build_seconds: 1200
+      quantidade_times: 4
+      pvp_seconds: 0
+      center:
+        world: Minigames
+        x: 303.52801264129664
+        y: 65.0
+        z: 506.45000861008924
+        yaw: 94.50237274169922
+        pitch: 90.0
+      plot:
+        world: Minigames
+        x: 2
+        z: 3
+      paredes:
+        world: Minigames
+        x: 303
+        z: 506
+        minX: 203
+        maxX: 403
+        minZ: 406
+        maxZ: 606
+        minY: -64
+        maxY: 319
+        material: BARRIER
+      spawns:
+        '1':
+          world: Minigames
+          x: 224.0254929771106
+          y: 65.0
+          z: 426.666415426704
+          yaw: 142.35220336914062
+          pitch: 10.500011444091797
+        '2':
+          world: Minigames
+          x: 214.62030102886047
+          y: 65.0
+          z: 576.8331247358998
+          yaw: 69.15226745605469
+          pitch: 36.00004959106445
+        '3':
+          world: Minigames
+          x: 365.851345553458
+          y: 65.0
+          z: 570.2397730825181
+          yaw: 17.702224731445312
+          pitch: 18.600059509277344
+        '4':
+          world: Minigames
+          x: 373.13597931535037
+          y: 65.0
+          z: 435.9186494956548
+          yaw: -109.34777069091797
+          pitch: 31.050065994262695
+parkour:
+  mapas:
+    BETA_SN:
+      tempo_maximo: 600
+      spawn:
+        world: Minigames
+        x: -29.278811634554767
+        y: 65.0625
+        z: 68.63559663240846
+        yaw: 88.95198059082031
+        pitch: 4.799869537353516
+      chegada:
+        world: Minigames
+        x: -176.22790809764865
+        y: 65.0
+        z: 68.35358941688551
+        yaw: 84.45333862304688
+        pitch: 16.50004005432129
+      checkpoints:
+        '1':
+          world: Minigames
+          x: -51.417718805495184
+          y: 65.0
+          z: 67.34040492259375
+          yaw: 89.55197143554688
+          pitch: 79.34994506835938
+        '2':
+          world: Minigames
+          x: -86.09781648475848
+          y: 68.0
+          z: 63.000202130067
+          yaw: 96.00265502929688
+          pitch: 88.34992980957031
+        '3':
+          world: Minigames
+          x: -133.95128680177888
+          y: 65.0
+          z: 56.07265660258717
+          yaw: 97.05276489257812
+          pitch: 80.24998474121094
+outros:
+  mapas:
+    Portas_malucas:
+      tempo_maximo: 600
+      spawn:
+        world: Gbit_Old
+        x: 773.7714347323239
+        y: -60.0
+        z: 152.09485849173726
+        yaw: 89.10076904296875
+        pitch: 14.100011825561523
+      chegada:
+        world: Gbit_Old
+        x: 684.3000000119209
+        y: -60.0
+        z: 159.41574676807133
+        yaw: 88.50155639648438
+        pitch: 55.64995574951172
+      checkpoints:
+        '1':
+          world: Gbit_Old
+          x: 767.4516008009266
+          y: -60.0
+          z: 145.52730739673595
+          yaw: 91.20116424560547
+          pitch: 67.49993133544922
+        '2':
+          world: Gbit_Old
+          x: 767.4448503459078
+          y: -60.0
+          z: 158.5162771211961
+          yaw: 90.15122985839844
+          pitch: 72.74989318847656
+        '3':
+          world: Gbit_Old
+          x: 763.4320388951352
+          y: -60.0
+          z: 158.42874972708879
+          yaw: 88.05123901367188
+          pitch: 71.54986572265625
+        '4':
+          world: Gbit_Old
+          x: 763.4322874168763
+          y: -60.0
+          z: 146.5216971218434
+          yaw: 86.70132446289062
+          pitch: 88.94998931884766
+        '5':
+          world: Gbit_Old
+          x: 758.619914681927
+          y: -60.0
+          z: 152.4193410446049
+          yaw: 5.851409912109375
+          pitch: 86.10004425048828
+        '6':
+          world: Gbit_Old
+          x: 758.2996547892693
+          y: -60.0
+          z: 164.4825432366265
+          yaw: 91.05133056640625
+          pitch: 12.749993324279785
+        '7':
+          world: Gbit_Old
+          x: 753.6234210203871
+          y: -60.0
+          z: 152.3654994066063
+          yaw: 91.9514389038086
+          pitch: 12.899994850158691
+        '8':
+          world: Gbit_Old
+          x: 748.5725440700504
+          y: -60.0
+          z: 145.52184507545525
+          yaw: 87.9016342163086
+          pitch: 85.35002136230469
+        '9':
+          world: Gbit_Old
+          x: 743.4869959937568
+          y: -60.0
+          z: 154.46196972296718
+          yaw: 87.45159149169922
+          pitch: 89.4000244140625
+        '10':
+          world: Gbit_Old
+          x: 738.7829533215292
+          y: -60.0
+          z: 154.59119201412275
+          yaw: 96.60153198242188
+          pitch: 18.300128936767578
+        '11':
+          world: Gbit_Old
+          x: 730.7155469434032
+          y: -60.0
+          z: 145.42852485237273
+          yaw: 96.15167999267578
+          pitch: 13.050124168395996
+        '12':
+          world: Gbit_Old
+          x: 725.3776573096654
+          y: -60.0
+          z: 161.5910204116395
+          yaw: 78.6016845703125
+          pitch: 18.000104904174805
+        '13':
+          world: Gbit_Old
+          x: 720.6999999880791
+          y: -60.0
+          z: 153.52231429137936
+          yaw: 89.10176849365234
+          pitch: 9.300100326538086
+        '14':
+          world: Gbit_Old
+          x: 715.5549790029562
+          y: -60.0
+          z: 162.48979097203815
+          yaw: 87.00210571289062
+          pitch: 81.30008697509766
+    Labirinto:
+      tempo_maximo: 600
+      spawn:
+        world: Minigames
+        x: 320.12726237440285
+        y: 65.0
+        z: -294.85312100091926
+        yaw: 136.04931640625
+        pitch: 13.50003433227539
+      chegada:
+        world: Minigames
+        x: 248.58879546160654
+        y: 65.0
+        z: -312.5720416598959
+        yaw: 91.80010986328125
+        pitch: 86.40006256103516
+      checkpoints:
+        '1':
+          world: Minigames
+          x: 278.72615663987403
+          y: 65.0
+          z: -310.6160218312579
+          yaw: -86.10012817382812
+          pitch: 83.24977111816406
+        '2':
+          world: Minigames
+          x: 307.36466041073095
+          y: 65.0
+          z: -322.4749847587849
+          yaw: -99.00018310546875
+          pitch: 73.04978942871094
+        '3':
+          world: Minigames
+          x: 308.0227731054871
+          y: 65.0
+          z: -303.30000001192093
+          yaw: 53.099212646484375
+          pitch: 68.69981384277344
+        '4':
+          world: Minigames
+          x: 289.969436247961
+          y: 65.0
+          z: -296.41603384664
+          yaw: 70.1988525390625
+          pitch: 71.69982147216797
+        '5':
+          world: Minigames
+          x: 264.3085727893349
+          y: 65.0
+          z: -306.43091987128355
+          yaw: 130.49880981445312
+          pitch: 74.8499755859375
+minigames:
+  toggles:
+    lava:
+      10check: true
+      10sem: true
+    corridagelo:
+      padrao: false
+    bossraid:
+      padrao: false
+    outros:
+      labirinto: true
+    esconde:
+      selva: true
+      mansao_pan: true
+    skywars:
+      pedro_quinto: true
+    corrida:
+      animal: true
+    survivel:
+      padrao: true
+    diamondwars:
+      diamonts_wars: true
+  enabled:
+    bedwars: false
+    skywars: false
+    kill_boss: false
+    lava: true
+    mansao: false
+    parque: false
+    corrida: false
+    escaperoom: false
+    prisonescape: false
+    fabricapvp: false
+    starwars: false
+    killteacher: false
+    bossraid: false
+    zombiesbeta: false
+    survivel: true
+    construcao: false
+    impostor: false
+    esconde: true
+corridagelo:
+  mapas:
+    Padrão:
+      nome: Padrão
+      spawn_nether:
+        ==: org.bukkit.Location
+        world: world_nether
+        x: -53.0
+        y: 102.0
+        z: 26.0
+        pitch: 0.0
+        yaw: 0.0
+      spawn_end:
+        ==: org.bukkit.Location
+        world: world_the_end
+        x: 1043.0
+        y: 70.0
+        z: 2.0
+        pitch: 0.0
+        yaw: 0.0
+      chegada:
+        ==: org.bukkit.Location
+        world: world_the_end
+        x: 1184.0
+        y: 55.0
+        z: -185.0
+        pitch: 0.0
+        yaw: 0.0
+      checkpoints: []
+    Corrida Animal:
+      nome: Corrida Animal
+      spawn_nether:
+        ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 355.0
+        y: -62.0
+        z: -9.0
+        pitch: 0.0
+        yaw: 0.0
+      chegada:
+        ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 252.0
+        y: -61.0
+        z: -16.0
+        pitch: 0.0
+        yaw: 0.0
+      checkpoints:
+      - ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 271.0
+        y: -61.0
+        z: -34.0
+        pitch: 0.0
+        yaw: 0.0
+      - ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 270.0
+        y: -61.0
+        z: -34.0
+        pitch: 0.0
+        yaw: 0.0
+      - ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 252.0
+        y: -61.0
+        z: -16.0
+        pitch: 0.0
+        yaw: 0.0
+      veiculo_inicio: HORSE
+      checkpoint_veiculos:
+      - PIG
+      - ''
+      - STRIDER
+      tempo_limite: 300
+    Animal:
+      nome: Animal
+      spawn_nether:
+        ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 355.2181329928138
+        y: -59.0
+        z: -23.42384542333541
+        pitch: 88.350105
+        yaw: 1.7998064
+      checkpoints:
+      - ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 355.5445917880527
+        y: -62.0
+        z: -10.721874087347413
+        pitch: 61.65013
+        yaw: -1.6501933
+      - ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 276.7692758048771
+        y: -59.9375
+        z: -26.5414993742735
+        pitch: 85.20025
+        yaw: 102.74948
+      - ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 254.284409482182
+        y: -60.0
+        z: -15.529843595788062
+        pitch: 35.550293
+        yaw: 89.09943
+      veiculo_inicio: pe
+      checkpoint_veiculos:
+      - HORSE
+      - PIG
+      - STRIDER
+      tempo_limite: 300
+      enabled: true
+      chegada:
+        ==: org.bukkit.Location
+        world: Gbit_Old
+        x: 265.44384144569653
+        y: -59.9375
+        z: -30.53396953086551
+        pitch: 87.450386
+        yaw: -86.84943
+impostor:
+  maps: {}
+skywars:
+  mapas:
+    Pedro_Quinto:
+      disponivel: true
+      tempo_partida: 300
+      quantidade_ilhas: 8
+      center:
+        world: Minigames
+        x: 96.30000001192093
+        y: 237.0
+        z: 508.69990302329524
+        yaw: -90.89340209960938
+        pitch: 90.0
+      plot:
+        world: Minigames
+        x: 1
+        z: 3
+      spawns:
+        '1':
+          world: Minigames
+          x: 46.43506121840388
+          y: 237.0
+          z: 454.4556541016913
+          yaw: 132.904052734375
+          pitch: 45.4500617980957
+        '2':
+          world: Minigames
+          x: 44.26057503530022
+          y: 237.0
+          z: 559.5963823847168
+          yaw: 45.005615234375
+          pitch: 35.85002136230469
+        '3':
+          world: Minigames
+          x: 150.61056349977292
+          y: 237.0
+          z: 458.2956752117574
+          yaw: -133.94349670410156
+          pitch: 33.59999465942383
+        '4':
+          world: Minigames
+          x: 155.684152000116
+          y: 237.0
+          z: 511.3237793657831
+          yaw: -90.14347076416016
+          pitch: 45.74998474121094
+        '5':
+          world: Minigames
+          x: 98.4143906998673
+          y: 237.0
+          z: 450.3184036645864
+          yaw: 178.80654907226562
+          pitch: 35.54997634887695
+        '6':
+          world: Minigames
+          x: 94.39305627381789
+          y: 237.0
+          z: 563.5036388153362
+          yaw: -1.04339599609375
+          pitch: 41.09995651245117
+        '7':
+          world: Minigames
+          x: 146.76681645854276
+          y: 237.0
+          z: 558.8356509773652
+          yaw: -43.04345703125
+          pitch: 33.149967193603516
+        '8':
+          world: Minigames
+          x: 42.47943040402917
+          y: 237.0
+          z: 504.575153558549
+          yaw: 90.15643310546875
+          pitch: 40.0499382019043
+      schematic: Skywars_pedro_quinto
+buildbattle:
+  locais:
+  - world: Casa
+    x: -268.6764302058744
+    y: 63.0
+    z: 612.3875152989937
+    yaw: 90.462036
+    pitch: 88.64999
+    plot-id: -5;13
+  - world: Casa
+    x: -317.8311486262984
+    y: 63.0
+    z: 611.8136956611681
+    yaw: -17.987995
+    pitch: 42.900017
+    plot-id: -6;13
+  - world: Casa
+    x: -268.90390591556917
+    y: 63.0
+    z: 563.1159760279116
+    yaw: -73.18741
+    pitch: -5.6999564
+    plot-id: -5;12
+  - world: Casa
+    x: -218.72894364742163
+    y: 63.0
+    z: 564.1299653742591
+    yaw: -2.3873367
+    pitch: 23.700005
+    plot-id: -4;12
+  - world: Casa
+    x: -219.69517635057758
+    y: 63.0
+    z: 664.0882299383591
+    yaw: 85.81269
+    pitch: 90.0
+    plot-id: -4;14
+  - world: Casa
+    x: -272.34217683182493
+    y: 63.0
+    z: 661.4722352258061
+    yaw: -175.3374
+    pitch: 90.0
+    plot-id: -5;14
+  - world: Casa
+    x: -169.87630917851692
+    y: 63.0
+    z: 610.6275498365189
+    yaw: -81.13743
+    pitch: 89.10003
+    plot-id: -3;13
+  - world: Casa
+    x: -171.1530987728368
+    y: 63.0
+    z: 562.986943795919
+    yaw: -72.28732
+    pitch: 29.1
+    plot-id: -3;12
+  - world: Casa
+    x: -222.37839273941754
+    y: 63.0
+    z: 714.1571621295697
+    yaw: -99.45005
+    pitch: 9.00001
+    plot-id: -4;15
+  - world: Casa
+    x: -168.0130070985699
+    y: 63.0
+    z: 712.2328826434393
+    yaw: -117.60008
+    pitch: 16.499989
+    plot-id: -3;15
+  - world: Casa
+    x: -171.5
+    y: 63.0
+    z: 666.5217761893539
+    yaw: 0.0
+    pitch: 0.0
+    plot-id: -3;14
+  - world: Casa
+    x: -317.5493755941476
+    y: 63.0
+    z: 561.0614695948466
+    yaw: -2.2499995
+    pitch: 88.34999
+    plot-id: -6;12
+  - world: Casa
+    x: -315.82401259121735
+    y: 63.0
+    z: 661.6408003920053
+    yaw: -155.25002
+    pitch: 0.15002988
+    plot-id: -6;14
+  - world: Casa
+    x: -317.25908069271037
+    y: 63.0
+    z: 707.3857327677663
+    yaw: -174.74998
+    pitch: 38.99998
+    plot-id: -6;15
+  - world: Casa
+    x: -269.9380559224057
+    y: 63.0
+    z: 708.7777552793452
+    yaw: 177.45021
+    pitch: 25.35001
+    plot-id: -5;15
+  - world: Casa
+    x: -224.541996248058
+    y: 63.0
+    z: 611.5073428389763
+    yaw: -87.90021
+    pitch: 21.59996
+    plot-id: -4;13
+  config:
+    tempo_construcao: 300
+    tempo_review: 20

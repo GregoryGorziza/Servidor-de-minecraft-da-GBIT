@@ -1,0 +1,19 @@
+# Ferramentas de build e runtime (regeneráveis)
+PortableGit-*/
+apache-maven-*/
+BuildTools.exe
+BuildTools.log.txt
+CraftBukkit/
+bundler/
+cache/
+libraries/
+versions/
+jna-*/
+
+# Logs
+logs/
+crash-reports/
+.console_history
+
+# Lock de sessão do mundo
+**/session.lock

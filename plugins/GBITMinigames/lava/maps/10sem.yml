@@ -1,0 +1,27 @@
+name: 10sem
+enabled: true
+start-y: 4
+end-y: 152
+interval: 10
+speed: 1
+pos1:
+  world: Minigames
+  x: -281.0
+  y: 6.0
+  z: 76.0
+  yaw: 0.0
+  pitch: 0.0
+pos2:
+  world: Minigames
+  x: -324.0
+  y: 8.0
+  z: 119.0
+  yaw: 0.0
+  pitch: 0.0
+spawn:
+  world: Minigames
+  x: -301.88162885022973
+  y: 4.0
+  z: 96.96521104135033
+  yaw: -171.45440673828125
+  pitch: 90.0

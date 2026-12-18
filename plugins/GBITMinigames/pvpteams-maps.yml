@@ -1,0 +1,161 @@
+mapas:
+  Fabrica:
+    disponivel: false
+    jogadores_minimo: 4
+    jogadores_maximo: 32
+    tempo_partida: 300
+    spawns:
+      amarelo:
+        world: Minigames
+        x: 58.430795202087694
+        y: 65.0
+        z: 152.19413791067126
+        yaw: -126.1514892578125
+        pitch: 14.399986267089844
+      azul:
+        world: Minigames
+        x: 57.629169587269615
+        y: 65.0
+        z: 84.29252808385408
+        yaw: -40.50147247314453
+        pitch: 2.0999834537506104
+      verde:
+        world: Minigames
+        x: 130.46556993791256
+        y: 65.0
+        z: 86.21832331463874
+        yaw: 26.24853515625
+        pitch: -1.5000011920928955
+      vermelho:
+        world: Minigames
+        x: 130.2786341883522
+        y: 65.0
+        z: 153.2387739519241
+        yaw: 139.4990234375
+        pitch: 4.499997138977051
+    quantidade_times: 4
+    times:
+    - vermelho
+    - azul
+    - verde
+    - amarelo
+  Beta:
+    disponivel: false
+    jogadores_minimo: 4
+    jogadores_maximo: 32
+    tempo_partida: 300
+    spawns:
+      vermelho:
+        world: Minigames
+        x: -135.5370894028354
+        y: 65.0
+        z: -315.51672246281504
+        yaw: 77.6201171875
+        pitch: 5.147356033325195
+      amarelo:
+        world: Minigames
+        x: -149.17125448664922
+        y: 65.0
+        z: -136.39244869450764
+        yaw: 107.3199462890625
+        pitch: 9.647369384765625
+      azul:
+        world: Minigames
+        x: -345.59942088033114
+        y: 65.0
+        z: -160.89735429040388
+        yaw: -152.329833984375
+        pitch: 6.797346115112305
+      verde:
+        world: Minigames
+        x: -345.24906553917236
+        y: 65.0
+        z: -337.7295503609554
+        yaw: -55.8809814453125
+        pitch: 7.247386932373047
+    quantidade_times: 4
+    times:
+    - vermelho
+    - azul
+    - verde
+    - amarelo
+  PVPdasGurias:
+    disponivel: false
+    jogadores_minimo: 4
+    jogadores_maximo: 32
+    tempo_partida: 300
+    spawns:
+      azul:
+        world: Minigames
+        x: 249.40383210421106
+        y: 65.0
+        z: -36.58404227130748
+        yaw: -179.69647216796875
+        pitch: 85.19994354248047
+      verde:
+        world: Minigames
+        x: 362.4880211682814
+        y: 65.0
+        z: -38.54892381628336
+        yaw: 176.854736328125
+        pitch: 58.34989547729492
+      amarelo:
+        world: Minigames
+        x: 363.67474158879503
+        y: 65.0
+        z: -151.5288265218616
+        yaw: 8.8524169921875
+        pitch: 35.24992370605469
+      vermelho:
+        world: Minigames
+        x: 249.63726095021184
+        y: 65.0
+        z: -153.50041295224312
+        yaw: -88.1982421875
+        pitch: 69.2999496459961
+    quantidade_times: 4
+    times:
+    - vermelho
+    - azul
+    - verde
+    - amarelo
+  Parque_Rainha:
+    disponivel: false
+    jogadores_minimo: 4
+    jogadores_maximo: 32
+    tempo_partida: 300
+    spawns:
+      vermelho:
+        world: Minigames
+        x: 209.37582596996808
+        y: 65.0
+        z: 396.49048639213987
+        yaw: -88.49813842773438
+        pitch: 10.650162696838379
+      amarelo:
+        world: Minigames
+        x: 373.90178415391625
+        y: 65.0
+        z: 395.1732204358004
+        yaw: 107.70150756835938
+        pitch: 12.450170516967773
+      verde:
+        world: Minigames
+        x: 372.05742028179793
+        y: 65.0
+        z: 265.3696151112329
+        yaw: 55.65163040161133
+        pitch: 8.100165367126465
+      azul:
+        world: Minigames
+        x: 207.4896173988765
+        y: 65.0625
+        z: 270.10492717174407
+        yaw: -0.598541259765625
+        pitch: 5.850134372711182
+    quantidade_times: 4
+    times:
+    - vermelho
+    - azul
+    - verde
+    - amarelo
